@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baekhwa-sejong.github.io/sitemap.xml

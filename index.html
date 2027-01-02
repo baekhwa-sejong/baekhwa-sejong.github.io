@@ -8,7 +8,7 @@
 <meta name="author" content="백화부동산공인중개사사무소">
 <meta name="robots" content="index, follow">
 <meta name="naver-site-verification" content="70b3847a935f130374f65785904d15a2c7537b7c">
-<meta name="keywords" content="백화부동산, 백화부동산공인중개사사무소, 세종 부동산, 나성동 부동산, 나릿재마을 5단지, 한신더휴리저브, 세종 아파트 실거래가, 세종 상가, 세종 오피스텔, 세종 전월세, 계약 전 체크리스트">
+<meta name="keywords" content="백화부동산, 백화부동산공인중개사사무소, 세종 부동산, 나성동 부동산, 나릿재마을 5단지, 한신더휴리저브, 세종 아파트 실거래가, 세종 상가, 세종 오피스텔, 세종 전월세, 세종 법원경매, 세종 아파트 경매, 계약 전 체크리스트">
 <meta name="theme-color" content="#0E1F3A" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A1424" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
@@ -648,6 +648,57 @@ button{font-family:inherit;}
   *,*::before,*::after{animation:none !important;transition:none !important;}
   html{scroll-behavior:auto;}
 }
+/* auc-section:style:start */
+/* ── 세종시 법원경매정보 (경매 물건) ── */
+.tablist-3{grid-template-columns:repeat(3,1fr);}
+.tablist-3 [role="tab"]{font-size:13.5px;padding:0 2px;letter-spacing:-.02em;}
+.tabpanel.auc-panel{padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;}
+.auc-meta{margin:0 0 10px;font-size:13.5px;font-weight:600;line-height:1.55;color:var(--gold-ink);}
+.auc-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
+.auc-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px;box-shadow:var(--shadow);min-width:0;}
+.auc-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 10px;}
+.auc-date{margin:0;font-size:13px;font-weight:700;line-height:1.5;color:var(--ink-strong);}
+.auc-date span{font-size:11.5px;font-weight:700;letter-spacing:.05em;color:var(--ink-soft);margin-right:6px;}
+.auc-date b{font-family:var(--font-num);font-size:17px;font-weight:500;letter-spacing:.02em;color:var(--gold-ink);}
+.auc-date em{font-style:normal;font-size:12.5px;font-weight:700;color:var(--ink-soft);margin-left:3px;}
+.auc-badge{display:inline-block;padding:2px 10px;border-radius:999px;border:1px solid var(--gold-line);background:rgba(212,168,67,.10);font-size:12px;font-weight:700;line-height:1.5;color:var(--gold-ink);white-space:nowrap;}
+.auc-badge.new{background:var(--tab-on-bg);border-color:transparent;color:var(--tab-on-fg);}
+.auc-case{margin:8px 0 0;font-size:12.5px;line-height:1.5;color:var(--ink-soft);word-break:keep-all;overflow-wrap:anywhere;}
+.auc-panel .auc-name{margin:4px 0 0;font-family:var(--font-display);font-size:17.5px;font-weight:700;line-height:1.45;letter-spacing:-.01em;color:var(--ink-strong);}
+.auc-addr{margin:2px 0 0;font-size:13.5px;line-height:1.55;color:var(--ink-soft);}
+.auc-facts{margin:12px 0 0;padding:10px 0 0;border-top:1px dashed var(--line-strong);display:grid;grid-template-columns:1fr 1fr;gap:9px 12px;}
+.auc-facts > div{min-width:0;}
+.auc-facts dt{margin:0;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--gold-ink);}
+.auc-facts dd{margin:2px 0 0;font-size:14px;line-height:1.5;color:var(--ink);}
+.auc-facts dd b{font-weight:700;color:var(--ink-strong);}
+.auc-usage{display:block;margin-top:1px;font-size:11.5px;font-weight:600;line-height:1.45;color:var(--ink-soft);}
+.auc-exact{display:block;margin-top:1px;font-family:var(--font-num);font-size:12px;letter-spacing:.01em;color:var(--ink-soft);}
+.auc-rate{display:inline-block;margin-left:5px;padding:1px 6px;border-radius:6px;background:rgba(212,168,67,.12);font-size:11.5px;font-weight:700;line-height:1.5;color:var(--gold-ink);white-space:nowrap;}
+.auc-memo{margin:11px 0 0;font-size:12.5px;line-height:1.62;color:var(--ink-soft);}
+.auc-tags{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px;}
+.auc-tags li{padding:2px 8px;border-radius:6px;border:1px solid var(--line-strong);background:rgba(212,168,67,.06);font-size:12px;font-weight:600;line-height:1.5;color:var(--ink-soft);}
+.auc-tags li.warn{border-color:var(--seal);color:var(--seal);background:transparent;}
+.auc-src{margin:16px 0 0;font-size:13px;line-height:1.68;color:var(--ink-soft);}
+.auc-src + .auc-src{margin-top:4px;}
+.auc-cta{margin-top:16px;display:grid;gap:12px;padding:18px 16px;background:var(--paper);border:1px solid var(--gold-line);border-radius:16px;box-shadow:var(--shadow);}
+.auc-cta p{margin:0;font-size:14px;line-height:1.68;color:var(--ink-soft);}
+.auc-cta p strong{display:block;margin-bottom:5px;font-family:var(--font-display);font-size:19px;font-weight:700;line-height:1.4;color:var(--ink-strong);}
+.auc-btns{display:grid;gap:8px;}
+.auc-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:52px;padding:7px 14px;border-radius:12px;border:1.5px solid transparent;text-align:center;text-decoration:none;transition:transform .12s ease;}
+.auc-btn span{font-size:14px;font-weight:700;line-height:1.35;}
+.auc-btn b{font-family:var(--font-num);font-size:17px;font-weight:600;letter-spacing:.02em;line-height:1.25;}
+.auc-btn:active{transform:scale(.988);}
+.auc-btn.gold{background:var(--gold);color:#0E1F3A;}
+.auc-btn.line{border-color:var(--line-strong);background:transparent;color:var(--ink);}
+.auc-form-note{margin:10px 0 0;font-size:12.5px;line-height:1.62;color:var(--ink-soft);}
+@media (min-width:600px){
+  .auc-btns{grid-template-columns:1.35fr 1fr;}
+}
+@media (min-width:840px){
+  .auc-list{grid-template-columns:1fr 1fr;gap:14px;}
+  .auc-cta{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:18px;padding:20px 22px;}
+}
+/* auc-section:style:end */
 </style>
 </head>
 <body>
@@ -1164,6 +1215,437 @@ button{font-family:inherit;}
     </div>
   </section>
 
+  <section class="sheet" id="auction" aria-labelledby="h-auction">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">법원경매정보</p>
+        <h2 id="h-auction">세종시 법원경매<br>진행 물건</h2>
+        <p class="sec-lead">대법원 법원경매정보(courtauction.go.kr)에 공고된 세종특별자치시 매각 예정 물건을 매각기일이 가까운 순으로 아파트, 상가·오피스텔, 토지로 나눠 정리했습니다. 어느 법원에서 진행하는지와 물건번호까지 함께 적었으니 상담 전에 확인해 보세요.</p>
+      </header>
+
+      <div class="tabs auc-tabs">
+        <div class="tablist tablist-3" role="tablist" aria-label="세종 경매 물건 유형" data-storage-key="bh_auc_tab">
+          <button type="button" role="tab" id="auc-tab-apt" aria-controls="auc-panel-apt" aria-selected="true" tabindex="0">아파트</button>
+          <button type="button" role="tab" id="auc-tab-shop" aria-controls="auc-panel-shop" aria-selected="false" tabindex="-1">상가·오피스텔</button>
+          <button type="button" role="tab" id="auc-tab-land" aria-controls="auc-panel-land" aria-selected="false" tabindex="-1">토지</button>
+        </div>
+        <div class="tabpanels">
+          <div class="tabpanel auc-panel" role="tabpanel" id="auc-panel-apt" aria-labelledby="auc-tab-apt" tabindex="0">
+            <p class="auc-meta">아파트 8건 · 매각기일 2027-01-05 ~ 2027-01-11 · 임박순</p>
+            <ul class="auc-list">
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.05</b><em>(화)</em></p>
+            <span class="auc-badge new">신건</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매6계 · 2026타경337 · 물건번호 1</p>
+          <h3 class="auc-name">첫마을아파트 104동 4층418호</h3>
+          <p class="auc-addr">세종특별자치시 한솔동 939</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>아파트</dd></div>
+            <div><dt>면적</dt><dd>3층 48.12㎡ + 4층 36.69㎡ (합 84.81㎡ · 25.66평)</dd></div>
+            <div><dt>감정가</dt><dd>6억 300만원<span class="auc-exact">603,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>6억 300만원</b><span class="auc-rate">감정가의 100%</span><span class="auc-exact">603,000,000원</span></dd></div>
+          </dl>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.05</b><em>(화)</em></p>
+            <span class="auc-badge new">신건</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매6계 · 2026타경600815 · 물건번호 1</p>
+          <h3 class="auc-name">이편한세상세종 110동 5층501호</h3>
+          <p class="auc-addr">세종특별자치시 조치원읍 신안리 542</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>아파트</dd></div>
+            <div><dt>면적</dt><dd>152.785㎡ (46.22평)</dd></div>
+            <div><dt>감정가</dt><dd>4억 2,200만원<span class="auc-exact">422,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>4억 2,200만원</b><span class="auc-rate">감정가의 100%</span><span class="auc-exact">422,000,000원</span></dd></div>
+          </dl>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.05</b><em>(화)</em></p>
+            <span class="auc-badge">유찰 4회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매6계 · 2025타경502706 · 물건번호 1</p>
+          <h3 class="auc-name">세종모닝시티 3층318호</h3>
+          <p class="auc-addr">세종특별자치시 어진동 664</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>주거형 오피스텔<span class="auc-usage">법원 용도: 아파트</span></dd></div>
+            <div><dt>면적</dt><dd>23.4552㎡ (7.1평)</dd></div>
+            <div><dt>감정가</dt><dd>1억 800만원<span class="auc-exact">108,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>2,593만 1,000원</b><span class="auc-rate">감정가의 24%</span><span class="auc-exact">25,931,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 매수보증금은 최저매각가격의 20%</p>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.05</b><em>(화)</em></p>
+            <span class="auc-badge">유찰 1회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매6계 · 2026타경600549 · 물건번호 1</p>
+          <h3 class="auc-name">푸르지오시티 11층1143호</h3>
+          <p class="auc-addr">세종특별자치시 어진동 656</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>주거형 오피스텔<span class="auc-usage">법원 용도: 아파트</span></dd></div>
+            <div><dt>면적</dt><dd>23.74㎡ (7.18평)</dd></div>
+            <div><dt>감정가</dt><dd>9,000만원<span class="auc-exact">90,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>6,300만원</b><span class="auc-rate">감정가의 70%</span><span class="auc-exact">63,000,000원</span></dd></div>
+          </dl>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.06</b><em>(수)</em></p>
+            <span class="auc-badge">유찰 11회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매3계 · 2025타경501486 · 물건번호 1</p>
+          <h3 class="auc-name">에스알파크시티 4층402호</h3>
+          <p class="auc-addr">세종특별자치시 나성동 한누리대로 321</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>주거형 오피스텔<span class="auc-usage">법원 용도: 아파트</span></dd></div>
+            <div><dt>면적</dt><dd>22.52㎡ (6.81평)</dd></div>
+            <div><dt>감정가</dt><dd>1억 1,300만원<span class="auc-exact">113,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>223만 4,000원</b><span class="auc-rate">감정가의 1%</span><span class="auc-exact">2,234,000원</span></dd></div>
+          </dl>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.06</b><em>(수)</em></p>
+            <span class="auc-badge">유찰 4회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매3계 · 2026타경600190 · 물건번호 1</p>
+          <h3 class="auc-name">세종포레뷰원 1동 8층801호</h3>
+          <p class="auc-addr">세종특별자치시 나성동 738</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>아파트(도시형생활주택)</dd></div>
+            <div><dt>면적</dt><dd>28.43㎡ (8.6평)</dd></div>
+            <div><dt>감정가</dt><dd>1억 3,700만원<span class="auc-exact">137,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>3,289만 4,000원</b><span class="auc-rate">감정가의 24%</span><span class="auc-exact">32,894,000원</span></dd></div>
+          </dl>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.11</b><em>(월)</em></p>
+            <span class="auc-badge">유찰 1회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매1계 · 2025타경502729 · 물건번호 1</p>
+          <h3 class="auc-name">삼정하이츠아파트 1동 10층1002호</h3>
+          <p class="auc-addr">세종특별자치시 조치원읍 죽림리 167</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>아파트</dd></div>
+            <div><dt>면적</dt><dd>61.9㎡ (18.72평)</dd></div>
+            <div><dt>감정가</dt><dd>1억 4,000만원<span class="auc-exact">140,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>9,800만원</b><span class="auc-rate">감정가의 70%</span><span class="auc-exact">98,000,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 매수인에게 대항할 수 있는 임차인이 있으며, 배당에서 보증금이 전액 변제되지 아니하면 잔액을 매수인이 인수함</p>
+          <ul class="auc-tags" aria-label="특이사항"><li class="warn">대항력 있는 임차인 가능성</li></ul>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.11</b><em>(월)</em></p>
+            <span class="auc-badge">유찰 1회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매1계 · 2025타경502298 · 물건번호 1</p>
+          <h3 class="auc-name">한뜰마을5단지 503동 29층2903호</h3>
+          <p class="auc-addr">세종특별자치시 어진동 682</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>아파트</dd></div>
+            <div><dt>면적</dt><dd>84.9967㎡ (25.71평)</dd></div>
+            <div><dt>감정가</dt><dd>8억 7,800만원<span class="auc-exact">878,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>6억 1,460만원</b><span class="auc-rate">감정가의 70%</span><span class="auc-exact">614,600,000원</span></dd></div>
+          </dl>
+        </li>
+            </ul>
+          </div>
+          <div class="tabpanel auc-panel" role="tabpanel" id="auc-panel-shop" aria-labelledby="auc-tab-shop" tabindex="0" hidden>
+            <p class="auc-meta">상가·오피스텔 8건 · 매각기일 2027-01-04 ~ 2027-01-06 · 임박순</p>
+            <ul class="auc-list">
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.04</b><em>(월)</em></p>
+            <span class="auc-badge">유찰 5회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매2계 · 2025타경502331 · 물건번호 1</p>
+          <h3 class="auc-name">왕관빌딩 2층206호</h3>
+          <p class="auc-addr">세종특별자치시 반곡동 862</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>근린시설</dd></div>
+            <div><dt>면적</dt><dd>63.84㎡ (19.31평)</dd></div>
+            <div><dt>감정가</dt><dd>5억 2,600만원<span class="auc-exact">526,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>8,840만 5,000원</b><span class="auc-rate">감정가의 16%</span><span class="auc-exact">88,405,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 감정평가서에 의하면 인접 호수(205호)와 벽체 구분 없이 이용 중임</p>
+          <ul class="auc-tags" aria-label="특이사항"><li>벽체 구분 없이 이용 중</li></ul>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.04</b><em>(월)</em></p>
+            <span class="auc-badge">유찰 1회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매2계 · 2025타경504053 · 물건번호 1</p>
+          <h3 class="auc-name">봉안리 205-6 제2종근린생활시설</h3>
+          <p class="auc-addr">세종특별자치시 장군면 봉안리 205-6</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>근린시설(건물+대지 일괄)</dd></div>
+            <div><dt>면적</dt><dd>건물 80.72㎡(24.42평) + 대지 287㎡(86.82평)</dd></div>
+            <div><dt>감정가</dt><dd>4억 7,489만 2,000원<span class="auc-exact">474,892,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>3억 3,242만 4,000원</b><span class="auc-rate">감정가의 69%</span><span class="auc-exact">332,424,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 일괄매각. 제시외 건물 포함</p>
+          <ul class="auc-tags" aria-label="특이사항"><li>일괄매각</li><li>제시외 건물 포함</li></ul>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.04</b><em>(월)</em></p>
+            <span class="auc-badge">유찰 1회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매2계 · 2026타경26 · 물건번호 1</p>
+          <h3 class="auc-name">세종시리베라아이누리도시형생활주택 3층309호</h3>
+          <p class="auc-addr">세종특별자치시 나성동 751</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>도시형생활주택<span class="auc-usage">법원 용도: 상가,오피스텔,근린시설</span></dd></div>
+            <div><dt>면적</dt><dd>29.8957㎡ (9.04평)</dd></div>
+            <div><dt>감정가</dt><dd>1억 3,100만원<span class="auc-exact">131,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>9,170만원</b><span class="auc-rate">감정가의 70%</span><span class="auc-exact">91,700,000원</span></dd></div>
+          </dl>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.05</b><em>(화)</em></p>
+            <span class="auc-badge">유찰 3회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매6계 · 2025타경503336 · 물건번호 1</p>
+          <h3 class="auc-name">라온프라이빗시티1 5층532호</h3>
+          <p class="auc-addr">세종특별자치시 도담동 664</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>상가·오피스텔<span class="auc-usage">법원 용도: 상가,오피스텔,근린시설</span></dd></div>
+            <div><dt>면적</dt><dd>26.9844㎡ (8.16평)</dd></div>
+            <div><dt>감정가</dt><dd>1억 1,500만원<span class="auc-exact">115,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>3,944만 5,000원</b><span class="auc-rate">감정가의 34%</span><span class="auc-exact">39,445,000원</span></dd></div>
+          </dl>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.05</b><em>(화)</em></p>
+            <span class="auc-badge">유찰 4회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매6계 · 2025타경503727 · 물건번호 1</p>
+          <h3 class="auc-name">푸르지오시티 8층853호</h3>
+          <p class="auc-addr">세종특별자치시 어진동 656</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>상가·오피스텔<span class="auc-usage">법원 용도: 상가,오피스텔,근린시설</span></dd></div>
+            <div><dt>면적</dt><dd>23.74㎡ (7.18평)</dd></div>
+            <div><dt>감정가</dt><dd>9,000만원<span class="auc-exact">90,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>2,160만 9,000원</b><span class="auc-rate">감정가의 24%</span><span class="auc-exact">21,609,000원</span></dd></div>
+          </dl>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.05</b><em>(화)</em></p>
+            <span class="auc-badge">유찰 3회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매6계 · 2025타경503973 · 물건번호 1</p>
+          <h3 class="auc-name">세종에비뉴힐에이 지층비1006호</h3>
+          <p class="auc-addr">세종특별자치시 어진동 670</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>상가·오피스텔<span class="auc-usage">법원 용도: 상가,오피스텔,근린시설</span></dd></div>
+            <div><dt>면적</dt><dd>64.7982㎡ (19.6평)</dd></div>
+            <div><dt>감정가</dt><dd>3억 3,500만원<span class="auc-exact">335,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>1억 1,490만 5,000원</b><span class="auc-rate">감정가의 34%</span><span class="auc-exact">114,905,000원</span></dd></div>
+          </dl>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.06</b><em>(수)</em></p>
+            <span class="auc-badge">유찰 4회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매3계 · 2025타경503750 · 물건번호 1</p>
+          <h3 class="auc-name">나릿재마을3단지 상가동 1층비103호</h3>
+          <p class="auc-addr">세종특별자치시 나성동 833</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>근린시설</dd></div>
+            <div><dt>면적</dt><dd>22.23㎡ (6.72평)</dd></div>
+            <div><dt>감정가</dt><dd>2억 6,700만원<span class="auc-exact">267,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>6,410만 7,000원</b><span class="auc-rate">감정가의 24%</span><span class="auc-exact">64,107,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 매수보증금은 최저매각가격의 20%</p>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.06</b><em>(수)</em></p>
+            <span class="auc-badge">유찰 6회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매3계 · 2025타경503924 · 물건번호 1</p>
+          <h3 class="auc-name">해피라움페스타 1층씨110호</h3>
+          <p class="auc-addr">세종특별자치시 대평동 680</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>근린시설</dd></div>
+            <div><dt>면적</dt><dd>50.48㎡ (15.27평)</dd></div>
+            <div><dt>감정가</dt><dd>8억 4,800만원<span class="auc-exact">848,000,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>9,976만 7,000원</b><span class="auc-rate">감정가의 11%</span><span class="auc-exact">99,767,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 공실 상태임. 건물 내부에 소재하는 에스컬레이터는 운행이 정지된 상태임</p>
+          <ul class="auc-tags" aria-label="특이사항"><li>공실</li></ul>
+        </li>
+            </ul>
+          </div>
+          <div class="tabpanel auc-panel" role="tabpanel" id="auc-panel-land" aria-labelledby="auc-tab-land" tabindex="0" hidden>
+            <p class="auc-meta">토지 8건 · 매각기일 2027-01-04 ~ 2027-01-06 · 임박순</p>
+            <ul class="auc-list">
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.04</b><em>(월)</em></p>
+            <span class="auc-badge">유찰 2회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매2계 · 2025타경503511 · 물건번호 1</p>
+          <h3 class="auc-name">연서면 국촌리 78-4 (답)</h3>
+          <p class="auc-addr">세종특별자치시 연서면 국촌리 78-4</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>전답(답)</dd></div>
+            <div><dt>면적</dt><dd>답 1,599㎡ (483.7평)</dd></div>
+            <div><dt>감정가</dt><dd>5억 1,008만 1,000원<span class="auc-exact">510,081,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>2억 4,994만원</b><span class="auc-rate">감정가의 49%</span><span class="auc-exact">249,940,000원</span></dd></div>
+          </dl>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.05</b><em>(화)</em></p>
+            <span class="auc-badge">유찰 3회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매6계 · 2025타경4068 · 물건번호 1</p>
+          <h3 class="auc-name">전의면 관정리 산104-3 외 6필 (임야·과수원)</h3>
+          <p class="auc-addr">세종특별자치시 전의면 관정리 산104-3 외</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>임야·과수원 등 7필 일괄<span class="auc-usage">법원 용도: 대지,임야,전답</span></dd></div>
+            <div><dt>면적</dt><dd>임야 3,634㎡ 외 6필 합 10,996㎡ (3,326.29평)</dd></div>
+            <div><dt>감정가</dt><dd>13억 2,069만 1,000원<span class="auc-exact">1,320,691,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>4억 5,299만 7,000원</b><span class="auc-rate">감정가의 34%</span><span class="auc-exact">452,997,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 일괄매각. 목록2·3은 지적도상 맹지, 목록1·4·5 중 일부는 도로로 이용 중이며, 목록6·7은 농지취득자격증명 제출 필요</p>
+          <ul class="auc-tags" aria-label="특이사항"><li>일괄매각</li><li>맹지</li><li>농취증 필요</li></ul>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.05</b><em>(화)</em></p>
+            <span class="auc-badge">유찰 3회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매6계 · 2025타경4077 · 물건번호 1</p>
+          <h3 class="auc-name">금남면 원봉리 404-3 외 3필 (전·과수원·임야)</h3>
+          <p class="auc-addr">세종특별자치시 금남면 원봉리 404-3 외</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>전·과수원·임야 4필 일괄<span class="auc-usage">법원 용도: 대지,임야,전답</span></dd></div>
+            <div><dt>면적</dt><dd>전 4,693㎡ 외 3필 합 8,159㎡ (2,468.1평)</dd></div>
+            <div><dt>감정가</dt><dd>20억 4,883만 8,000원<span class="auc-exact">2,048,838,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>7억 275만 2,000원</b><span class="auc-rate">감정가의 34%</span><span class="auc-exact">702,752,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 일괄매각. 목록3 지상 제시외 수목(복숭아나무 등 약 80여 주) 포함, 목록4 현황은 시멘트포장 도로, 목록1~3 농지취득자격증명 제출 필요</p>
+          <ul class="auc-tags" aria-label="특이사항"><li>일괄매각</li><li>농취증 필요</li></ul>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.05</b><em>(화)</em></p>
+            <span class="auc-badge">유찰 2회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매6계 · 2025타경502100 · 물건번호 1</p>
+          <h3 class="auc-name">장군면 봉안리 485-51 외 4필 (전·답)</h3>
+          <p class="auc-addr">세종특별자치시 장군면 봉안리 485-51 외</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>전·답 5필 일괄<span class="auc-usage">법원 용도: 전답</span></dd></div>
+            <div><dt>면적</dt><dd>전 887㎡ 외 4필 합 4,099㎡ (1,239.95평)</dd></div>
+            <div><dt>감정가</dt><dd>15억 5,896만 4,000원<span class="auc-exact">1,558,964,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>7억 6,389만 3,000원</b><span class="auc-rate">감정가의 49%</span><span class="auc-exact">763,893,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 일괄매각. 인접 토지와 경계가 불분명하여 필요시 경계측량이 요구됨. 목록 전부 현황은 전이며 매각 부동산 전부 농지취득자격증명 제출 필요</p>
+          <ul class="auc-tags" aria-label="특이사항"><li>일괄매각</li><li>농취증 필요</li><li>경계측량 필요</li></ul>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.05</b><em>(화)</em></p>
+            <span class="auc-badge">유찰 3회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매6계 · 2025타경503926 · 물건번호 1</p>
+          <h3 class="auc-name">전동면 심중리 437 (전)</h3>
+          <p class="auc-addr">세종특별자치시 전동면 심중리 437</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>전답(전)<span class="auc-usage">법원 용도: 대지,임야,전답</span></dd></div>
+            <div><dt>면적</dt><dd>전 248㎡ (75.02평)</dd></div>
+            <div><dt>감정가</dt><dd>3,844만원<span class="auc-exact">38,440,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>1,318만 5,000원</b><span class="auc-rate">감정가의 34%</span><span class="auc-exact">13,185,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 지적도상 맹지로 묵전 상태. 농지취득자격증명 제출 필요</p>
+          <ul class="auc-tags" aria-label="특이사항"><li>맹지</li><li>농취증 필요</li></ul>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.05</b><em>(화)</em></p>
+            <span class="auc-badge">유찰 2회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매6계 · 2026타경100 · 물건번호 1</p>
+          <h3 class="auc-name">조치원읍 신안리 171-11 (답)</h3>
+          <p class="auc-addr">세종특별자치시 조치원읍 신안리 171-11</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>전답(답)<span class="auc-usage">법원 용도: 대지,임야,전답</span></dd></div>
+            <div><dt>면적</dt><dd>답 1,183㎡ (357.86평)</dd></div>
+            <div><dt>감정가</dt><dd>14억 3,143만원<span class="auc-exact">1,431,430,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>7억 140만 1,000원</b><span class="auc-rate">감정가의 49%</span><span class="auc-exact">701,401,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 현황은 휴경 상태. 북서측·서측·북측 인근 필지와의 경계부근이 구거로 이용 중이어서 정확한 경계 확인은 지적측량 요함. 농지취득자격증명 제출 필요</p>
+          <ul class="auc-tags" aria-label="특이사항"><li>농취증 필요</li><li>일부 구거</li></ul>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.06</b><em>(수)</em></p>
+            <span class="auc-badge">유찰 6회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매3계 · 2025타경3928 · 물건번호 2</p>
+          <h3 class="auc-name">연서면 용암리 73-10 (전)</h3>
+          <p class="auc-addr">세종특별자치시 연서면 용암리 73-10</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>전답(전)</dd></div>
+            <div><dt>면적</dt><dd>전 63㎡ (19.06평)</dd></div>
+            <div><dt>감정가</dt><dd>2,847만 6,000원<span class="auc-exact">28,476,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>335만원</b><span class="auc-rate">감정가의 11%</span><span class="auc-exact">3,350,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 지적 및 현황상 맹지. 현황 일부가 인접 토지 주차장으로 이용 중. 농지취득자격증명 제출 필요, 토지현황 변경 시 원상회복명령 가능성 있음. 매수보증금은 최저매각가격의 20%</p>
+          <ul class="auc-tags" aria-label="특이사항"><li>맹지</li><li>농취증 필요</li><li>현황 주차장</li></ul>
+        </li>
+        <li class="auc-card">
+          <div class="auc-head">
+            <p class="auc-date"><span>매각기일</span><b>2027.01.06</b><em>(수)</em></p>
+            <span class="auc-badge">유찰 4회</span>
+          </div>
+          <p class="auc-case">대전지방법원 경매3계 · 2026타경17 · 물건번호 1</p>
+          <h3 class="auc-name">금남면 원봉리 399-16 (과수원)</h3>
+          <p class="auc-addr">세종특별자치시 금남면 원봉리 399-16</p>
+          <dl class="auc-facts">
+            <div><dt>유형</dt><dd>전답(과수원)</dd></div>
+            <div><dt>면적</dt><dd>과수원 7,400㎡ (2,238.5평)</dd></div>
+            <div><dt>감정가</dt><dd>20억 540만원<span class="auc-exact">2,005,400,000원</span></dd></div>
+            <div><dt>최저매각가</dt><dd><b>4억 7,261만 3,000원</b><span class="auc-rate">감정가의 23%</span><span class="auc-exact">472,613,000원</span></dd></div>
+          </dl>
+          <p class="auc-memo">법원 공고: 연고 미상의 분묘 수기 소재(분묘로 인해 제한받는 가격). 공부상 지목은 과수원이나 현황은 휴경지. 농지취득자격증명 제출 필요</p>
+          <ul class="auc-tags" aria-label="특이사항"><li class="warn">분묘</li><li>농취증 필요</li></ul>
+        </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <p class="auc-src">출처: 대법원 법원경매정보(courtauction.go.kr) 공개 자료 · 기준일 2027-01-02</p>
+      <p class="auc-src">※ 법원 기일 변경·취하·정정 가능성이 있으므로 입찰 전 반드시 매각물건명세서·현황조사서·감정평가서·등기부등본을 직접 확인하세요.</p>
+
+      <div class="auc-cta">
+        <p><strong>매수신청대리 · 권리분석 상담</strong>경매는 권리분석과 현장 확인이 먼저입니다. 사건번호와 물건번호를 알려 주시면 매각물건명세서·임차인 현황·매수인이 인수하게 되는 권리를 함께 짚어 드립니다. 입찰을 준비하신다면 매수신청대리 가능 여부와 보증금 준비 일정도 같이 확인해 드립니다.</p>
+        <div class="auc-btns">
+          <a class="auc-btn gold" href="tel:0448664552"><span>매수신청대리 · 권리분석 상담</span><b>044-866-4552</b></a>
+          <a class="auc-btn line" href="tel:01051193999"><span>휴대폰 전화 상담</span><b>010-5119-3999</b></a>
+        </div>
+      </div>
+      <p class="auc-form-note">* 매물 접수 폼은 매매·전세·월세 매물 접수용이라, 경매 상담은 전화로 연결됩니다.</p>
+    </div>
+  </section>
+
   <section class="sheet" id="faq" aria-labelledby="h-faq">
     <div class="wrap">
       <header class="section-head">
@@ -1220,6 +1702,7 @@ button{font-family:inherit;}
       <div><dt>전화</dt><dd><a href="tel:0448664552">044-866-4552</a> · <a href="tel:01051193999">010-5119-3999</a></dd></div>
     </dl>
     <div class="foot-links">
+      <a href="#auction">세종 경매정보</a>
       <a href="https://forms.gle/mLhesexGFEoLPZqP7" target="_blank" rel="noopener">매물 접수 폼</a>
       <a href="https://blog.naver.com/atih2063" target="_blank" rel="noopener">네이버 블로그</a>
       <a href="https://www.youtube.com/@baeghwa2063" target="_blank" rel="noopener">유튜브 백화부동산TV</a>
@@ -1328,41 +1811,50 @@ button{font-family:inherit;}
     resetOpen.focus();
   });
 
-  /* ── 2. 상담 분야 탭 ───────────────────────────────────────── */
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  /* auc-section:tabs:start */
+  /* ── 2. 탭 (상담 분야 · 세종 경매 물건 유형) ───────────────── */
+  function initTablist(tablist, storageKey) {
+    var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
+    if (!tabs.length) { return; }
 
-  function selectTab(tab, moveFocus) {
-    tabs.forEach(function (t) {
-      var on = (t === tab);
-      t.setAttribute('aria-selected', on ? 'true' : 'false');
-      t.tabIndex = on ? 0 : -1;
-      var panel = document.getElementById(t.getAttribute('aria-controls'));
-      if (panel) { panel.hidden = !on; }
+    function selectTab(tab, moveFocus) {
+      tabs.forEach(function (t) {
+        var on = (t === tab);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        var panel = document.getElementById(t.getAttribute('aria-controls'));
+        if (panel) { panel.hidden = !on; }
+      });
+      try { window.sessionStorage.setItem(storageKey, tab.id); } catch (e) {}
+      if (moveFocus) { tab.focus(); }
+    }
+
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () { selectTab(tab, false); });
+      tab.addEventListener('keydown', function (ev) {
+        var i = tabs.indexOf(tab);
+        var next = null;
+        if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown') { next = tabs[(i + 1) % tabs.length]; }
+        else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowUp') { next = tabs[(i - 1 + tabs.length) % tabs.length]; }
+        else if (ev.key === 'Home') { next = tabs[0]; }
+        else if (ev.key === 'End') { next = tabs[tabs.length - 1]; }
+        if (next) { ev.preventDefault(); selectTab(next, true); }
+      });
     });
-    try { window.sessionStorage.setItem('bh_tab', tab.id); } catch (e) {}
-    if (moveFocus) { tab.focus(); }
+
+    var startTab = null;
+    try {
+      var savedTab = window.sessionStorage.getItem(storageKey);
+      if (savedTab) { startTab = document.getElementById(savedTab); }
+    } catch (e) {}
+    if (startTab && tabs.indexOf(startTab) !== -1) { selectTab(startTab, false); }
+    else { selectTab(tabs[0], false); }
   }
 
-  tabs.forEach(function (tab) {
-    tab.addEventListener('click', function () { selectTab(tab, false); });
-    tab.addEventListener('keydown', function (ev) {
-      var i = tabs.indexOf(tab);
-      var next = null;
-      if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown') { next = tabs[(i + 1) % tabs.length]; }
-      else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowUp') { next = tabs[(i - 1 + tabs.length) % tabs.length]; }
-      else if (ev.key === 'Home') { next = tabs[0]; }
-      else if (ev.key === 'End') { next = tabs[tabs.length - 1]; }
-      if (next) { ev.preventDefault(); selectTab(next, true); }
-    });
+  Array.prototype.slice.call(document.querySelectorAll('[role="tablist"]')).forEach(function (list) {
+    initTablist(list, list.getAttribute('data-storage-key') || 'bh_tab');
   });
-
-  var startTab = null;
-  try {
-    var savedTab = window.sessionStorage.getItem('bh_tab');
-    if (savedTab) { startTab = document.getElementById(savedTab); }
-  } catch (e) {}
-  if (startTab && tabs.indexOf(startTab) !== -1) { selectTab(startTab, false); }
-  else if (tabs.length) { selectTab(tabs[0], false); }
+  /* auc-section:tabs:end */
 
 
   /* ── 3. 나릿재마을 5단지 사진 슬라이더 ─────────────────────── */
